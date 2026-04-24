@@ -1,7 +1,7 @@
-About DNET Labs
----------------
+About DNET Labs 
+- - - 
 
 DNET Labs is a startup based in Twente, the Netherlands, building the digital foundations of energy. 
-Its FlexAtelier platform connects to heat pumps, boilers, solar panels and batteries over their existing connectivity and turns them into smart-grid-ready flexibility assets — without hardware changes or firmware updates. DNET Labs handles S2-compliant communication (EN 50491-12-2) with DSOs, aggregators and energy suppliers, helping manufacturers, housing corporations and energy companies unlock demand-side flexibility across electricity, heating and hot water.
+It combines consultancy, engineering, and innovation to help energy and IoT teams build best-in-class software — grounded in open source and driven by real-world impact. Its work spans technology advisory, applied engineering in the energy and IoT domains, and products such as the FlexAtelier flexibility platform, which turns heat pumps, boilers, solar and batteries into smart-grid-ready assets. 
 
 Learn more at dnetlabs.co or contact hello@dnetlabs.co.
