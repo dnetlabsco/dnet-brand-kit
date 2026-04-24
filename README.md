@@ -2,7 +2,7 @@
 
 Thanks for writing about DNET Labs. This repo has everything you need to mention us in a newsletter, article, brochure, or deck — logos, descriptions, colors, and usage rules.
 
-**📦 [Download the full kit as a zip](https://github.com/dnetlabs/dnet-brand-kit/archive/refs/heads/main.zip)**
+**📦 [Download the full kit as a zip](https://github.com/dnetlabsco/dnet-brand-kit/archive/refs/heads/main.zip)**
 
 
 ---
